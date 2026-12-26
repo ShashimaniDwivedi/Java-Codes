@@ -4,9 +4,9 @@ class VarArgs
     public  int add(int ...arr)
     {
         int res=0;
-        for(int a:arr)
+        for(int a1:arr)
         {
-            res+=a;
+            res+=a1;
         }
         return res;
     }
